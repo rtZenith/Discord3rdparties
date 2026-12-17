@@ -28,7 +28,7 @@ A non-exhaustive collection of third-party clients and mods for Discord.
 		- [Official Clients](#official-clients)
 		- [Mods](#mods)
 			- [Plugin bundlers](#plugin-bundlers)
-   		- [Wrappers/adapters/launchers for the official clients](#wrappersadapterslaunchers-for-the-official-clients)	 
+   		- [Wrappers/adapters/launchers for the official clients](#wrappersadapterslaunchers-for-the-official-clients)
 		- [Third-Party Reimplementations](#third-party-reimplementations)
 	- [Game console clients](#game-console-clients)
 	- [Other clients](#other-clients)
@@ -50,6 +50,7 @@ A non-exhaustive collection of third-party clients and mods for Discord.
 | [Kettu](https://github.com/C0C0B01/Kettu) | A Discord mobile app client modification continuing [Bunny's](https://github.com/pyoncord/Bunny) mission | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Active |
 | [Voxi](https://github.com/ApexTeamPL/voxi-bundle) | A Discord mobile app client, fork of [Revenge Classic](https://github.com/revenge-mod/revenge-bundle) with additional features | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Active |
 | [Revenge](https://github.com/revenge-mod/Revenge) | A fork of [Bunny](https://github.com/pyoncord/Bunny) | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Active |
+| [Sunbird](https://github.com/sunbird-tools/sunbird) | A client modification and plugin platform for Discord Phoenix (Discord's native Rust client) with sandboxed Rust/WebAssembly and JavaScript plugins, custom UI, and themes. Runs on Android, iOS, Windows, macOS, and Linux. | [![Rust][Rust-Badge]][Rust-Url] | 🟢 Active |
 | [Valenced](https://github.com/Valenced/valenced) | Supercharge your Discord experience. Valenced is a client modification for Discord mobile. | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 🧻 Active |
 | [Unbound](https://www.unbound.rip/) | Cross-platform client modification for discord on mobile. | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Active |
 | [ShiggyCord](https://github.com/kmmiio99o/ShiggyCord) | Shiggy your Discord! Fork of [Kettu](https://codeberg.org/cocobo1/Kettu). Faster, refreshed, and with additional features. | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟠 🧻 On Hitaus, locked to v350.8 |
@@ -75,6 +76,7 @@ A non-exhaustive collection of third-party clients and mods for Discord.
 | :---: | :---: | :---: | :---: |
 | [Discord iOS](https://apps.apple.com/us/app/discord-chat-talk-hangout/id985746746) | Official iOS client | [Closed source] | 🟢 Active |
 | [Kettu](https://github.com/C0C0B01/Kettu) | A Discord mobile app client modification continuing [Bunny's](https://github.com/pyoncord/Bunny) mission | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Active |
+| [Sunbird](https://github.com/sunbird-tools/sunbird) | A client modification and plugin platform for Discord Phoenix (Discord's native Rust client) with sandboxed Rust/WebAssembly and JavaScript plugins, custom UI, and themes. Runs on Android, iOS, Windows, macOS, and Linux. | [![Rust][Rust-Badge]][Rust-Url] | 🟢 Active |
 | [Unbound](https://www.unbound.rip/) | Cross-platform client modification for discord on mobile. | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Active |
 | [Rain](https://codeberg.org/raincord/rain) | A Discord mod for mobile written from the ground up by the creators of [Kettu](https://github.com/C0C0B01/Kettu) | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🔵 Active *(In beta)* |
 | [Lampcord](https://github.com/l6t9/Lampcord) | A Kotlin Multiplatform Material 3 Discord client. | [![Kotlin][Kotlin-Badge]][Kotlin-Url] | 🔵 🧻 Active *(In beta)* |
@@ -116,6 +118,7 @@ A non-exhaustive collection of third-party clients and mods for Discord.
 | [reUpdater](https://github.com/cordpackers/reUpdater) | An open-source alternative to Discord's updater.node, featuring multithreaded downloads and allowing custom desktop client patches via an alternative update API. | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Active |
 | [Replugged](https://replugged.dev) | A lightweight Discord client mod focused on simplicity and performance. | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Active |
 | [shelter](https://github.com/uwu/shelter) | shelter is a new generation client mod built to be essentially bulletproof (i.e. Discord switch to SWC). | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Active |
+| [Sunbird](https://github.com/sunbird-tools/sunbird) | A client modification and plugin platform for Discord Phoenix (Discord's native Rust client) with sandboxed Rust/WebAssembly and JavaScript plugins, custom UI, and themes. Runs on Android, iOS, Windows, macOS, and Linux. | [![Rust][Rust-Badge]][Rust-Url] | 🟢 Active |
 | [Equicord](https://github.com/Equicord/Equicord) | Fork of Vencord with extra plugins and features. | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Active |
 | [Vencord](https://github.com/Vendicated/Vencord) | Proper context isolation, inline patches, Custom CSS, Useful™ plugins | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Active |
 | [Paicord](https://github.com/llsc12/Paicord) | A native Discord client for iOS and macOS written in Swift using SwiftUI, with a goal of feature parity with customisation and Quality-of-Life additions! | [![Swift][Swift-Badge]][Swift-Url] | 🟠🔵 Active *(still in development state)* |
@@ -269,7 +272,7 @@ A non-exhaustive collection of third-party clients and mods for Discord.
 | [DiscordBotClient (2022 - 2025)](https://github.com/ChrisEric1/ChrisEric1.GitHub.io) | older-style Discord Bot Client (lighter, fewer features). | [![JavaScript][JavaScript-Badge]][JavaScript-Url] [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Active <br/> ⛔ This client is meant to be used with Discord Apps (Bots) |
 | [Kori](https://github.com/cyan-2048/Discord4KaiOS) |Unofficial Discord Client for KaiOS made using SolidJS | [![TypeScript][TypeScript-Badge]][TypeScript-Url] |  🟢 Active |
 | [Discord WAP](https://github.com/gtrxAC/discord-wap) |  Client for old mobile web browsers with Wireless Application Protocol 1.x support | [![JavaScript][JavaScript-Badge]][JavaScript-Url] |  🟢 Active |
-| [Miranda NG](https://miranda-ng.org) | Multi Protocol Program that supports Discord | [![C++][C++-Badge]][C++-Url] | 🟢 Active | 
+| [Miranda NG](https://miranda-ng.org) | Multi Protocol Program that supports Discord | [![C++][C++-Badge]][C++-Url] | 🟢 Active |
 | [bitlbee-discord](https://github.com/sm00th/bitlbee-discord) | Discord protocol plugin for BitlBee. | [![C][C-Badge]][C-Url] | 🟠 On hiatus, since September 2021 |
 | [discord-aos](https://github.com/ruslang02/discord-aos) | Discord client for Sailfish OS  | [![Qt][Qt-Badge]][Qt-Url] [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟠 On hiatus, since November 2021 |
 | [crocodile](https://github.com/tbodt/crocodile) | Discord client for TempleOS. | [![Python][Python-Badge]][Python-Url] | 🟠 On hiatus, since November 2017 |
@@ -297,7 +300,7 @@ The following are server implementations that reimplement Discord's client-serve
 | [Anticensor](https://github.com/erkinalp/anticensor) | A three-way merge of Spacebar Chat and Harmony with extensions | [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Yes | 🚽🟢 Active |
 | [Miranda NG](https://miranda-ng.org) | Multi Protocol Program that supports Discord | [![C++][C++-Badge]][C++-Url] | 🟢 Yes  | 🟢 Active |
 | [Oldcord](https://github.com/oldcordapp/OldCordV3) | An open-source reimplementation of the old (2015-2018) Discord backend, including an on-demand client patcher. | [![JavaScript][JavaScript-Badge]][JavaScript-Url] | 🟢 Yes | 🔵 Active, official instance is down |
-| [Reflectcord](https://github.com/V3L0C1T13S/reflectcord) | Reimplementation of Discord API Server on top of Revolt.chat | [![JavaScript][JavaScript-Badge]][JavaScript-Url] [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Yes | 🟠 On hiatus, since Jan 2024 | 
+| [Reflectcord](https://github.com/V3L0C1T13S/reflectcord) | Reimplementation of Discord API Server on top of Revolt.chat | [![JavaScript][JavaScript-Badge]][JavaScript-Url] [![TypeScript][TypeScript-Badge]][TypeScript-Url] | 🟢 Yes | 🟠 On hiatus, since Jan 2024 |
 | [Litecord](https://gitlab.com/litecord/litecord) | Partial reimplementation of Discord API Server | [![Python][Python-Badge]][Python-Url] | 🟠 Allowed, not intended | 🟠 On hiatus, since December 2023 |
 
 
@@ -316,7 +319,7 @@ The following are server implementations that reimplement Discord's client-serve
 		- [Patcher](https://github.com/geniiii/patcher)
 		- [Audio Hook](https://github.com/geniiii/ripcord-audio-hook)
 [^4]: As of now we know little about this mod, but more info will be filled in as it is discovered.
-[^5]: Client missing features SpaceBar server has. 
+[^5]: Client missing features SpaceBar server has.
 [^6]: Discord may temporarily suspend your account and ask you to reset password due to activities such as unauthorized token logins.
 [^7]: Dissent makes no effort to spoof a real client, and intentionally omits `X-Super-Properties` among other things a real client has.
 	  (source: [Hacker News](https://news.ycombinator.com/item?id=39763438). [Archive](http://web.archive.org/web/20260207181228/https://news.ycombinator.com/item?id=39763438) from February 7, 2026.)
